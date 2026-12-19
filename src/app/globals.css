@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #102b46;
+  --blue: #174d78;
+  --gold: #d6a64b;
+  --ink: #17212b;
+  --muted: #6b7280;
+  --paper: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1180px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: 64px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: var(--navy);
+  padding: 13px 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background .2s;
+}
+
+.btn-primary:hover {
+  background: var(--blue);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.vehicle-card {
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  background: white;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 35px #102b4614;
+}
+
+.field {
+  width: 100%;
+  border: 1px solid #d8dee7;
+  border-radius: 5px;
+  background: white;
+  padding: 12px 14px;
+  outline: none;
+}
+
+.field:focus {
+  border-color: var(--blue);
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .section {
+    padding-block: 42px;
+  }
+}
