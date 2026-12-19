@@ -17,7 +17,7 @@ export const vehicles = [
     doors: 5,
     euro: "Euro 6",
     price: 76000,
-    currency: "EUR",
+    currency: "USDT",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1571727798577-340250f48c15?auto=format&fit=crop&w=1400&q=85",
@@ -66,7 +66,7 @@ export const vehicles = [
     doors: 5,
     euro: "Euro 6",
     price: 69500,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1559167628-9394a8576f33?auto=format&fit=crop&w=1400&q=85",
@@ -114,7 +114,7 @@ export const vehicles = [
     doors: 5,
     euro: "Euro 6",
     price: 82500,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1728236436940-10b097998033?auto=format&fit=crop&w=1400&q=85",
@@ -163,7 +163,7 @@ export const vehicles = [
     doors: 5,
     euro: "Euro 6",
     price: 79500,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1664614522843-5885fa9e39d9?auto=format&fit=crop&w=1400&q=85",
@@ -212,7 +212,7 @@ export const vehicles = [
     doors: 4,
     euro: "Euro 6",
     price: 112000,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1764089859662-7b4773dff85b?auto=format&fit=crop&w=1400&q=85",
@@ -264,7 +264,7 @@ export const vehicles = [
     doors: 4,
     euro: "Euro 6",
     price: 118000,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1537659927884-e041e466cb35?auto=format&fit=crop&w=1400&q=85",
@@ -313,7 +313,7 @@ export const vehicles = [
     doors: 4,
     euro: "Euro 6",
     price: 129000,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1764089859662-7b4773dff85b?auto=format&fit=crop&w=1400&q=85",
@@ -362,7 +362,7 @@ export const vehicles = [
     doors: 4,
     euro: "Euro 6",
     price: 145000,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1780296269675-169390638617?auto=format&fit=crop&w=1400&q=85",
@@ -411,7 +411,7 @@ export const vehicles = [
     doors: 4,
     euro: "Euro 6",
     price: 165000,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1763789381416-7b94c5f97560?auto=format&fit=crop&w=1400&q=85",
@@ -461,7 +461,7 @@ export const vehicles = [
     doors: 4,
     euro: "Euro 6",
     price: 215000,
-    currency: "EUR",
+    currency: "EU",
     condition: "New (0 km)",
     image:
       "https://images.unsplash.com/photo-1763789381108-b5622140f2e0?auto=format&fit=crop&w=1400&q=85",
