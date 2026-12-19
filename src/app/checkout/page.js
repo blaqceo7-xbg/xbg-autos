@@ -112,9 +112,9 @@ export default function CheckoutPage() {
 
           {submitted && (
             <div className="mt-5 rounded-lg bg-green-50 p-4 text-sm leading-6 text-green-900">
-              Your enquiry has been prepared in this demonstration. No order has
+              Your enquiry has been prepared. No order has
               been sent or payment taken. Connect a secure order service before
-              using this form for real customers.
+              using this form.
             </div>
           )}
         </form>
