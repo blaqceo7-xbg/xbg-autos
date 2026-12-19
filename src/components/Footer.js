@@ -27,11 +27,11 @@ export default function Footer() {
         <div>
           <h3 className="font-bold">Contact</h3>
           <div className="mt-4 grid gap-3 text-sm text-slate-300">
-            <a href="https://wa.me/4447473293176" target="_blank">
-              WhatsApp: +44 474 732 93176
+            <a href="https://wa.me/447473293176" target="_blank">
+              WhatsApp: +44 74 7329 3176
             </a>
-            <a href="mailto:plivatenetwork@gmail.com">
-              plivatenetwork@gmail.com
+            <a href="mailto:xbg-autos@hotmail.com">
+              xbg-autos@hotmail.com
             </a>
           </div>
         </div>
