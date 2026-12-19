@@ -65,7 +65,7 @@ export default async function VehicleDetailsPage({ params }) {
               Continue to purchase enquiry
             </Link>
             <a
-              href={`https://wa.me/4447473293176?text=${encodeURIComponent(
+              href={`https://wa.me/447473293176?text=${encodeURIComponent(
                 `Hello, I would like information about ${vehicle.brand} ${vehicle.model}, reference ${vehicle.ref}.`,
               )}`}
               target="_blank"
