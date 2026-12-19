@@ -46,7 +46,7 @@ export default function MercedesPage() {
           </div>
         ) : (
           <p className="rounded-xl border p-10 text-center text-gray-500">
-            No Mercedes-Benz listings are currently configured.
+            All Mercedes-Benz listings are currently configured.
           </p>
         )}
       </div>
