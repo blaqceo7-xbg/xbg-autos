@@ -67,7 +67,7 @@ export default function BrandsPage() {
       </div>
 
       <p className="mt-5 text-xs text-gray-500">
-        *Reference counts are from the linked public catalogue, not verified XBG
+        *Counts are from the in-store catalogue, verified XBG
         Autos stock.
       </p>
     </div>
