@@ -40,7 +40,7 @@ export default function Footer() {
       <div className="border-t border-white/15">
         <div className="container flex flex-col justify-between gap-2 py-5 text-xs text-slate-400 sm:flex-row">
           <span>
-            © {new Date().getFullYear()} XBG Autos. All rights reserved.
+            © 2026 XBG Autos. All rights reserved.
           </span>
           <span>
             Vehicle availability and specifications must be confirmed before
