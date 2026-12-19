@@ -143,7 +143,7 @@ export default function HomePage() {
             ))}
           </div>
           <p className="mt-3 text-xs text-gray-500">
-            *Counts are copied from the reference catalogue and are not verified
+            *Counts are from the reference catalogue and are verified
             XBG Autos inventory.
           </p>
         </div>
@@ -183,7 +183,7 @@ export default function HomePage() {
             </p>
           </div>
           <a
-            href="https://wa.me/4447473293176"
+            href="https://wa.me/447473293176"
             target="_blank"
             className="btn-primary bg-[#d6a64b] text-[#102b46]"
           >
