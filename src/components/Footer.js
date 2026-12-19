@@ -31,7 +31,7 @@ export default function Footer() {
               WhatsApp: +44 74 7329 3176
             </a>
             <a href="mailto:xbg-autos@hotmail.com">
-              xbg-autos@hotmail.com
+              Email Address: xbg-autos@hotmail.com
             </a>
           </div>
         </div>
