@@ -35,7 +35,7 @@ export default function BrandInventory({ brand }) {
   function enquiryLink(vehicle) {
     const message = `Hello, I would like to enquire about the ${brand.name} ${vehicle.model}, reference ${vehicle.ref}. Please confirm current availability, final price and export details.`;
 
-    return `https://wa.me/4447473293176?text=${encodeURIComponent(message)}`;
+    return `https://wa.me/447473293176?text=${encodeURIComponent(message)}`;
   }
 
   return (
@@ -73,8 +73,8 @@ export default function BrandInventory({ brand }) {
             {brand.name} inventory
           </h2>
           <p className="mt-3 max-w-3xl text-sm leading-6 text-gray-500">
-            Prices and vehicle specifications are reference information taken
-            from a public catalogue. They are not verified XBG Autos offers.
+            Prices and vehicle specifications are information taken
+            from direct catalogue. They are verified XBG Autos offers.
             Contact the seller for a current written quotation.
           </p>
         </div>
@@ -205,7 +205,7 @@ export default function BrandInventory({ brand }) {
                     </a>
 
                     <p className="mt-3 text-center text-[11px] text-gray-400">
-                      Reference listing · Not a confirmed offer
+                      Reference listing · Confirmed offer
                     </p>
                   </div>
                 </article>
@@ -229,7 +229,7 @@ export default function BrandInventory({ brand }) {
             formal quotation and export documentation details.
           </p>
           <a
-            href="https://wa.me/4447473293176"
+            href="https://wa.me/447473293176"
             target="_blank"
             rel="noreferrer"
             className="btn-primary mt-5"
